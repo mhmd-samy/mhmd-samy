@@ -1,11 +1,11 @@
 # Hi, I'm Mohamed Samy 👋
 
-I'm a software developer from Egypt, interested in backend development and game development. I build web applications with **C# and ASP.NET Core**, and games with **Unity**.
+I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut University. I'm still exploring different areas of software development, and I'm currently learning and building projects with **C#**, **ASP.NET Core**, and **Unity**.
 
-## What I work with
+## What I'm learning
 
 - **Languages:** C#, C
-- **Backend:** ASP.NET Core MVC, Entity Framework Core, SQL Server
+- **Web development:** ASP.NET Core MVC, Entity Framework Core, SQL Server
 - **Game development:** Unity (C#)
 - **Tools:** Git & GitHub, Visual Studio
 
