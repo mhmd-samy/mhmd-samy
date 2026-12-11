@@ -4,7 +4,7 @@ I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut
 
 ## What I'm learning
 
-- **Languages:** C#, C
+- **Languages:** C#, C, Python, SQL, HTML, CSS
 - **Web development:** ASP.NET Core MVC, Entity Framework Core, SQL Server
 - **Game development:** Unity (C#)
 - **Tools:** Git & GitHub, Visual Studio
@@ -21,3 +21,4 @@ A car-services web application built with ASP.NET Core 8 MVC and SQL Server. Use
 ## Contact
 
 - GitHub: [github.com/mohamed-samy7](https://github.com/mohamed-samy7)
+- LinkedIn: [linkedin.com/in/mohamed-samy117](https://www.linkedin.com/in/mohamed-samy117)
