@@ -11,7 +11,7 @@ I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut
 
 ## Featured project
 
-### [EGYmotor](https://github.com/mohamed-samy7/EGYmotor)
+### [EGYmotor](https://github.com/mhmd-samy/EGYmotor)
 A car-services web application I built on my own as a college project, using ASP.NET Core 8 MVC and SQL Server. Users register, request a technician with a photo of the problem, track their requests, and pay online. It includes BCrypt password hashing, session-based login, image uploads, and an admin dashboard with user/request management and monthly profit tracking.
 
 ## Education
@@ -30,5 +30,5 @@ A car-services web application I built on my own as a college project, using ASP
 
 ## Contact
 
-- GitHub: [github.com/mohamed-samy7](https://github.com/mohamed-samy7)
-- LinkedIn: [linkedin.com/in/mohamed-samy117](https://www.linkedin.com/in/mohamed-samy117)
+- GitHub: [github.com/mhmd-samy](https://github.com/mhmd-samy)
+- LinkedIn: [linkedin.com/in/mhmd-samy](https://www.linkedin.com/in/mhmd-samy)
