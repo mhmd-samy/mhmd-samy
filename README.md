@@ -17,6 +17,7 @@ A car-services web application I built on my own as a college project, using ASP
 ## Currently
 
 - Building a third-person zombie survival game in Unity.
+- Exploring cybersecurity as an area of interest.
 
 ## Contact
 
