@@ -14,6 +14,15 @@ I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut
 ### [EGYmotor](https://github.com/mohamed-samy7/EGYmotor)
 A car-services web application I built on my own as a college project, using ASP.NET Core 8 MVC and SQL Server. Users register, request a technician with a photo of the problem, track their requests, and pay online. It includes BCrypt password hashing, session-based login, image uploads, and an admin dashboard with user/request management and monthly profit tracking.
 
+## Education
+
+- **B.Sc. in Information Technology** — Faculty of Computers and Information, Assiut University (2022–2027, fourth year)
+
+## Languages
+
+- Arabic
+- English (intermediate)
+
 ## Currently
 
 - Building a third-person zombie survival game in Unity.
