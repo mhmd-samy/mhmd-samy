@@ -32,3 +32,4 @@ A car-services web application I built on my own as a college project, using ASP
 
 - GitHub: [github.com/mhmd-samy](https://github.com/mhmd-samy)
 - LinkedIn: [linkedin.com/in/mhmd-samy](https://www.linkedin.com/in/mhmd-samy)
+- Email: [mohamedsamyelsawy7@gmail.com](mailto:mohamedsamyelsawy7@gmail.com)
