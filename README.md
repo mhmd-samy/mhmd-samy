@@ -55,7 +55,7 @@ I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut
 <td width="50%" valign="top">
 
 ### 🧟 Zombie Factory
-**Third-person zombie survival game — Computer Animation course project.**
+**Third-person zombie survival game — Solo project — Computer Animation course.**
 - **Tech:** `Unity` · `C#`
 - Survive 5 escalating zombie waves in an abandoned factory.
 - Multiple zombie types, explosive barrels, pickups, combo scoring, and full Start / Pause / Win / Lose UI.
