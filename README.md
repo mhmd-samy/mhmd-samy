@@ -54,7 +54,7 @@ I'm a fourth-year IT student at the Faculty of Computers and Information, Assiut
 </td>
 <td width="50%" valign="top">
 
-### 🧟 Zombie Factory
+### 🧟 [Zombie Factory](https://github.com/mhmd-samy/zombie-factory)
 **Third-person zombie survival game — Solo project — Computer Animation course.**
 - **Tech:** `Unity` · `C#`
 - Survive 5 escalating zombie waves in an abandoned factory.
